@@ -215,10 +215,11 @@ p {
    ========================================================================= */
 .hero-bg {
   position: relative;
-  background-image: url("https://images.unsplash.com/photo-1543326727-cf6c39e8f84c?q=80&w=2000&auto=format&fit=crop"); /* Football / Community stadium placeholder */
+  background-image: url("https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778005186/association_layoun_wassa_zqjpo2.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  height: 80vh;
   min-height: 500px;
   display: flex;
   align-items: center;
@@ -226,13 +227,44 @@ p {
   text-align: center;
   padding: 60px 24px;
 }
+@media (max-width: 768px) {
+  .hero-bg {
+    aspect-ratio: 16 / 9;
+    height: auto;
+    min-height: unset;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #000;
+  }
+}
+
+.hero-text-section {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 80px 24px 20px 24px;
+}
+.hero-text-section h1 {
+  font-size: 3rem;
+  color: var(--slate-900);
+  margin-bottom: 24px;
+  line-height: 1.3;
+  font-weight: 800;
+}
+.hero-text-section p {
+  font-size: 1.25rem;
+  color: var(--slate-600);
+  margin-bottom: 32px;
+}
+
 .hero-overlay {
   position: absolute;
   top: 0;
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(15, 23, 42, 0.75);
+  background: transparent;
 }
 .hero-content {
   position: relative;
@@ -1894,11 +1926,14 @@ a.contact-box:hover {
   .section {
     padding: 48px 24px;
   }
+  .hero-text-section {
+    padding: 48px 24px 20px 24px;
+  }
 
-  .hero-content h1 {
+  .hero-content h1, .hero-text-section h1 {
     font-size: 2.25rem;
   }
-  .hero-content p {
+  .hero-content p, .hero-text-section p {
     font-size: 1.125rem;
   }
 
@@ -1970,14 +2005,18 @@ a.contact-box:hover {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  min-height: 80vh;
 }
 
-.league-hero::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(0, 0, 0, 0.2);
+@media (max-width: 768px) {
+  .league-hero {
+    aspect-ratio: 16 / 9;
+    height: auto !important;
+    min-height: unset;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #000;
+    transform: scale(1);
+  }
 }
