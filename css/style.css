@@ -222,6 +222,8 @@ p {
   height: 80vh;
   min-height: 500px;
   display: flex;
+  flex-direction: column;
+  gap: 16px;
   align-items: center;
   justify-content: center;
   text-align: center;
@@ -232,10 +234,22 @@ p {
   font-weight: bold;
   text-align: center;
   line-height: 1.4;
+  margin: 0;
   padding: 0 20px;
   font-size: 42px;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
 }
+
+.hero-bg .hero-slogan {
+  color: #3af5b1;
+  text-align: center;
+  margin: 0;
+  padding: 0 20px;
+  font-size: clamp(16px, 4vw, 1.25rem);
+  font-weight: 500;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
 @media (max-width: 1024px) {
   .hero-title {
     font-size: 32px;
@@ -246,10 +260,11 @@ p {
     aspect-ratio: 16 / 9;
     height: auto;
     min-height: unset;
-    background-size: contain;
+    background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
-    background-color: #000;
+    background-color: transparent;
+    padding: 0;
   }
   .hero-title {
     font-size: 22px;
@@ -2001,16 +2016,16 @@ a.contact-box:hover {
   .achievement-block {
     flex-direction: column-reverse !important;
     gap: 0;
+    text-align: right;
+    direction: rtl;
   }
-  .activity-content,
-  .achievement-content {
+  .activity-content {
     padding: 32px;
     text-align: center;
   }
-  .achievement-content h3::after {
-    left: 50%;
-    right: auto;
-    transform: translateX(-50%);
+  .achievement-content {
+    padding: 32px;
+    text-align: right;
   }
   .activity-image-wrapper {
     width: 100%;
