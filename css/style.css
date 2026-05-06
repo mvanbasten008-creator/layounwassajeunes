@@ -227,6 +227,20 @@ p {
   text-align: center;
   padding: 60px 24px;
 }
+.hero-title {
+  color: #ffffff;
+  font-weight: bold;
+  text-align: center;
+  line-height: 1.4;
+  padding: 0 20px;
+  font-size: 42px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 32px;
+  }
+}
 @media (max-width: 768px) {
   .hero-bg {
     aspect-ratio: 16 / 9;
@@ -236,6 +250,9 @@ p {
     background-repeat: no-repeat;
     background-position: center;
     background-color: #000;
+  }
+  .hero-title {
+    font-size: 22px;
   }
 }
 
@@ -744,6 +761,18 @@ p {
 
 .pt-0 {
   padding-top: 0 !important;
+}
+
+.group-title {
+  font-weight: bold;
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #16db65;
+  display: inline-block;
+  padding-bottom: 5px;
+  color: var(--slate-800);
 }
 
 /* Teams Grid */
