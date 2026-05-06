@@ -282,7 +282,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // 2. Set initial scroll position to the original elements (middle)
     function centerToMiddle() {
-      const centerCard = allCards[middleStartIndex];
+      const centerCard = allCards[0];
       if (centerCard) {
         scrollToCard(centerCard, "auto");
       }
