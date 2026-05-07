@@ -63,18 +63,11 @@ body {
   text-decoration: none;
   letter-spacing: -0.025em;
 }
-.logo::before {
-  content: "C.";
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 40px;
-  height: 40px;
-  background-color: var(--primary);
-  border-radius: 8px;
-  color: white;
-  font-weight: 700;
-  font-size: 1.25rem;
+
+.logo-img {
+  height: 56px;
+  width: auto;
+  object-fit: contain;
 }
 
 .logo-text {
@@ -2207,6 +2200,12 @@ a.contact-box:hover {
 }
 
 @media (max-width: 768px) {
+  .logo-img {
+    height: 64px;
+  }
+  .logo-text {
+    display: none;
+  }
   .nav-wrapper {
     padding: 0 24px;
   }
