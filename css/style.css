@@ -241,7 +241,7 @@ p {
 }
 
 .hero-bg .hero-slogan {
-  color: #3af5b1;
+  color: #26d494;
   text-align: center;
   margin: 0;
   padding: 0 20px;
@@ -288,6 +288,80 @@ p {
   font-size: 1.25rem;
   color: var(--slate-600);
   margin-bottom: 32px;
+}
+
+/* Promo Section */
+.promo-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.btn-league-promo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #26d494;
+  color: white;
+  text-decoration: none;
+  padding: 16px 40px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(38, 212, 148, 0.3);
+}
+
+.btn-league-promo:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(38, 212, 148, 0.4);
+  background-color: #20b881;
+}
+
+.promo-section .promo-desc {
+  font-size: 1.15rem;
+  color: var(--slate-600);
+  margin: 0;
+  text-align: center;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.promo-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+
+.promo-logos img {
+  height: 160px;
+  width: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 640px) {
+  .promo-section {
+    gap: 20px;
+  }
+  .btn-league-promo {
+    padding: 14px 24px;
+    width: 100%;
+    max-width: 320px;
+    font-size: 1.1rem;
+  }
+  .promo-logos img {
+    height: 100px;
+  }
+  .promo-logos {
+    gap: 20px;
+  }
+  .promo-section .promo-desc {
+    font-size: 1rem;
+    padding: 0 16px;
+  }
 }
 
 .hero-overlay {
@@ -785,12 +859,12 @@ p {
   font-size: 18px;
   color: #111;
   background: #ffffff;
-  border: 2px solid #16db65;
-  border-left: 6px solid #16db65;
+  border: 2px solid #26d494;
+  border-left: 6px solid #26d494;
   border-radius: 6px;
   letter-spacing: 1px;
   margin-bottom: 15px;
-  box-shadow: 0 2px 10px rgba(22, 219, 101, 0.15);
+  box-shadow: 0 2px 10px rgba(38, 212, 148, 0.15);
 }
 
 /* Teams Grid */
@@ -1592,6 +1666,17 @@ tr:hover {
   }
   .gallery-item {
     flex: 0 0 calc(33.333% - 16px);
+  }
+}
+@media (max-width: 768px) {
+  .gallery-scroll {
+    gap: 16px;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 20px;
+  }
+  .gallery-item {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
   }
 }
 .gallery-item:hover {

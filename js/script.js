@@ -115,17 +115,120 @@ document.addEventListener("DOMContentLoaded", () => {
   const btnNext = document.getElementById("galleryBtnNext");
 
   if (galleryScroll && btnPrev && btnNext) {
-    const scrollAmount = 300; // adjust based on item width
+    const originalItems = Array.from(galleryScroll.querySelectorAll(".gallery-item"));
+    const numOriginals = originalItems.length;
+
+    const prependGroup = [];
+    const appendGroup = [];
+
+    // Create 2 sets of clones for prepend
+    for (let i = 0; i < 2; i++) {
+      originalItems.forEach((item) => {
+        const clone = item.cloneNode(true);
+        prependGroup.push(clone);
+      });
+    }
+
+    // Create 2 sets of clones for append
+    for (let i = 0; i < 2; i++) {
+      originalItems.forEach((item) => {
+        const clone = item.cloneNode(true);
+        appendGroup.push(clone);
+      });
+    }
+
+    prependGroup.reverse().forEach((clone) => galleryScroll.prepend(clone));
+    appendGroup.forEach((clone) => galleryScroll.append(clone));
+
+    let allItems = Array.from(galleryScroll.querySelectorAll(".gallery-item"));
+    const totalItems = allItems.length;
+
+    function scrollGalleryToItem(index, behavior = "smooth") {
+       if (index < 0 || index >= allItems.length) return;
+       const card = allItems[index];
+       
+       const carouselRect = galleryScroll.getBoundingClientRect();
+       const containerCenter = carouselRect.left + carouselRect.width / 2;
+       
+       const rect = card.getBoundingClientRect();
+       const cardCenter = rect.left + rect.width / 2;
+       const delta = cardCenter - containerCenter;
+
+       if (behavior === "auto") {
+         galleryScroll.style.scrollSnapType = "none";
+         galleryScroll.style.scrollBehavior = "auto";
+         galleryScroll.scrollBy({ left: delta, behavior: "auto" });
+         // Force reflow
+         void galleryScroll.offsetWidth;
+         // Clean up inline styles to restore CSS definitions
+         galleryScroll.style.scrollBehavior = "";
+         galleryScroll.style.scrollSnapType = "";
+       } else {
+         galleryScroll.scrollBy({ left: delta, behavior: "smooth" });
+       }
+    }
+
+    // Initialize position to the middle to enable infinite swiping in both directions
+    setTimeout(() => {
+        const middleStartIndex = numOriginals * 2;
+        scrollGalleryToItem(middleStartIndex, "auto");
+    }, 100);
 
     btnPrev.addEventListener("click", () => {
-      // Note: Since right-to-left layout might affect direction
-      // and we set the buttons as Next/Prev depending on the language direction.
-      // But let's scroll left/right with scrollBy
+      const scrollAmount = window.innerWidth <= 768 ? galleryScroll.clientWidth : 300;
       galleryScroll.scrollBy({ left: scrollAmount, behavior: "smooth" });
     });
 
     btnNext.addEventListener("click", () => {
+      const scrollAmount = window.innerWidth <= 768 ? galleryScroll.clientWidth : 300;
       galleryScroll.scrollBy({ left: -scrollAmount, behavior: "smooth" });
+    });
+
+    function getClosestGalleryIndex() {
+      const carouselRect = galleryScroll.getBoundingClientRect();
+      const containerCenter = carouselRect.left + carouselRect.width / 2;
+
+      let closestIndex = 0;
+      let minDistance = Infinity;
+
+      allItems.forEach((card, index) => {
+        const rect = card.getBoundingClientRect();
+        const cardCenter = rect.left + rect.width / 2;
+        const distance = Math.abs(cardCenter - containerCenter);
+        if (distance < minDistance) {
+          minDistance = distance;
+          closestIndex = index;
+        }
+      });
+      return closestIndex;
+    }
+
+    let isScrollingGallery;
+    let isHandlingGalleryJump = false;
+
+    // Detect scroll end and jump seamlessly to maintain infinite loop
+    galleryScroll.addEventListener("scroll", () => {
+      window.clearTimeout(isScrollingGallery);
+
+      isScrollingGallery = setTimeout(function () {
+          if (!isHandlingGalleryJump) {
+             const closestIndex = getClosestGalleryIndex();
+             // If we scrolled into the first group (or close to it)
+             if (closestIndex <= numOriginals) {
+                 isHandlingGalleryJump = true;
+                 const equivalentIndex = closestIndex + numOriginals * 2;
+                 scrollGalleryToItem(equivalentIndex, "auto");
+                 setTimeout(() => (isHandlingGalleryJump = false), 50);
+             } 
+             // If we scrolled into the last group (or close to it)
+             else if (closestIndex >= totalItems - numOriginals - 1) {
+                 isHandlingGalleryJump = true;
+                 const equivalentIndex = closestIndex - numOriginals * 2;
+                 scrollGalleryToItem(equivalentIndex, "auto");
+                 setTimeout(() => (isHandlingGalleryJump = false), 50);
+             }
+          }
+      }, 50); // Small debounce for snap stabilization
     });
   }
 
