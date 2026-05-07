@@ -403,6 +403,172 @@ p {
 }
 
 /* =========================================================================
+   About Section (من نحن)
+   ========================================================================= */
+.about-section {
+  padding: 60px 24px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-img-col {
+  position: relative;
+  z-index: 1;
+}
+
+.about-img-wrapper {
+  position: relative;
+  border-radius: 16px;
+  overflow: visible;
+}
+
+.about-image {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.about-year-badge {
+  position: absolute;
+  bottom: 30px;
+  left: -30px;
+  background-color: #26d494;
+  color: white;
+  padding: 24px 32px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 20px rgba(38, 212, 148, 0.3);
+  z-index: 2;
+}
+
+.year-num {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.year-text {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.about-text-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-headline {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--slate-900);
+  line-height: 1.4;
+  margin-bottom: 24px;
+}
+
+.highlight-green {
+  color: #26d494;
+}
+
+.about-body {
+  font-size: 1.1rem;
+  color: var(--slate-600);
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 16px;
+}
+
+.stat-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f8fafc;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.stat-info {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+}
+
+.stat-label {
+  font-size: 0.95rem;
+  color: var(--slate-500);
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--slate-900);
+}
+
+.stat-icon {
+  background-color: #e0f8ee;
+  color: #26d494;
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .about-img-col {
+    order: -1;
+  }
+  .about-year-badge {
+    left: 20px;
+    bottom: -20px;
+  }
+  .about-image {
+    height: 350px;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-stats {
+    grid-template-columns: 1fr;
+  }
+  .about-year-badge {
+    left: 10px;
+    padding: 16px 24px;
+  }
+  .year-num {
+    font-size: 2rem;
+  }
+}
+
+/* =========================================================================
    Announcement Section
    ========================================================================= */
 .announcement-card {
