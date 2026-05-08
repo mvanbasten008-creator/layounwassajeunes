@@ -45,10 +45,10 @@
         <!-- 4. المباريات -->
         <section class="section matches-section max-width pt-0" id="matches-section">
             <div class="matches-header">
-                <p class="matches-subtitle">NEXT MATCHES</p>
-                <div id="countdown-container"></div>
                 <h2 class="matches-title">مباريات الجولة الأولى</h2>
                 <p class="matches-date">الأحد 10 ماي 2026</p>
+                <p class="matches-subtitle" style="margin-top: 24px;">NEXT MATCHES</p>
+                <div id="countdown-container"></div>
             </div>
 
             <!-- Part 1 Carousel -->
@@ -672,14 +672,26 @@
           const formattedSeconds = String(seconds).padStart(2, '0');
 
           countdownContainer.innerHTML = `
-            <div class="live-countdown">
-              <div class="countdown-segment">${formattedDays}</div>
+            <div class="live-countdown" dir="ltr">
+              <div class="countdown-segment">
+                <div class="countdown-value">${formattedDays}</div>
+                <div class="countdown-label">Days</div>
+              </div>
               <div class="countdown-separator">:</div>
-              <div class="countdown-segment">${formattedHours}</div>
+              <div class="countdown-segment">
+                <div class="countdown-value">${formattedHours}</div>
+                <div class="countdown-label">Hrs</div>
+              </div>
               <div class="countdown-separator">:</div>
-              <div class="countdown-segment">${formattedMinutes}</div>
+              <div class="countdown-segment">
+                <div class="countdown-value">${formattedMinutes}</div>
+                <div class="countdown-label">Min</div>
+              </div>
               <div class="countdown-separator">:</div>
-              <div class="countdown-segment">${formattedSeconds}</div>
+              <div class="countdown-segment">
+                <div class="countdown-value">${formattedSeconds}</div>
+                <div class="countdown-label">Sec</div>
+              </div>
             </div>
           `;
         }

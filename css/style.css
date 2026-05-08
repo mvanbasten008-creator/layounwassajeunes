@@ -1207,7 +1207,7 @@ p {
 .live-countdown {
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;
   gap: 12px;
   font-family: "Oswald", "Impact", "Arial Narrow", sans-serif;
   color: #ed0037;
@@ -1217,6 +1217,7 @@ p {
   text-shadow: 0 4px 12px rgba(237, 0, 55, 0.2);
   margin-top: 16px;
   margin-bottom: 24px;
+  direction: ltr;
 }
 
 .countdown-segment {
@@ -1225,6 +1226,21 @@ p {
   align-items: center;
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.02em;
+}
+
+.countdown-value {
+  line-height: 1;
+}
+
+.countdown-label {
+  font-size: 0.875rem;
+  color: var(--slate-500);
+  font-family: system-ui, -apple-system, sans-serif;
+  margin-top: 6px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-shadow: none;
 }
 
 .countdown-separator {
@@ -1246,16 +1262,20 @@ p {
 
 @media (max-width: 640px) {
   .live-countdown {
-    font-size: 2.5rem;
-    gap: 8px;
+    font-size: 2.25rem;
+    gap: 6px;
     margin-top: 12px;
     margin-bottom: 16px;
   }
   .countdown-separator {
-    font-size: 1.75rem;
+    font-size: 1.5rem;
   }
   .countdown-message {
-    font-size: 1.75rem;
+    font-size: 1.5rem;
+  }
+  .countdown-label {
+    font-size: 0.75rem;
+    letter-spacing: 0.02em;
   }
 }
 
