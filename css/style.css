@@ -1103,9 +1103,23 @@ p {
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
 }
 .sporty-table th {
-  background-color: var(--soft-green);
+  background-color: var(--primary);
   color: var(--slate-900);
-  border-bottom: 2px solid var(--primary);
+  border-bottom: 3px solid var(--primary-dark);
+}
+
+.group-standings-title {
+  color: #ffffff;
+  background-color: var(--slate-900);
+  text-align: center;
+  font-family: inherit;
+  font-size: 1.5rem;
+  font-weight: 800;
+  padding: 10px 48px;
+  border-radius: 8px;
+  margin: 0 auto 24px auto;
+  border-bottom: 4px solid var(--primary);
+  width: max-content;
 }
 .sporty-table td {
   padding: 16px 24px;
