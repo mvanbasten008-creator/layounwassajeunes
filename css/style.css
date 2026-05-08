@@ -2044,8 +2044,18 @@ tr:hover {
 .about-hero {
   position: relative;
   width: 100%;
-  padding: 100px 24px 80px;
-  background: linear-gradient(135deg, var(--soft-green), #ffffff);
+  aspect-ratio: 1920 / 900;
+  max-height: 900px;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 24px;
+  background-image: url('https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778265112/association_layoun_wassa_1_oxj4ts.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   overflow: hidden;
   text-align: center;
 }
@@ -2356,7 +2366,8 @@ a.contact-box:hover {
     font-size: 2rem;
   }
   .about-hero {
-    padding: 80px 24px 60px;
+    padding: 60px 24px 40px;
+    min-height: 200px;
   }
 
   .activity-block {
