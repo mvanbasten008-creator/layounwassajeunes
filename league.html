@@ -34,7 +34,7 @@
 
 
         <!-- أزرار التنقل السريعة -->
-        <section class="section max-width" style="padding-top: 32px; padding-bottom: 0;">
+        <section class="section max-width" style="padding-top: 32px; padding-bottom: 48px;">
             <div class="league-info-buttons">
                 <a href="#" class="league-info-btn league-info-btn-primary">النتائج</a>
                 <a href="#" class="league-info-btn league-info-btn-primary">المباريات</a>
@@ -42,90 +42,11 @@
             </div>
         </section>
 
-        <!-- 2. الفرق المشاركة -->
-        <section class="section max-width">
-            <h2 class="section-title">الفرق المشاركة</h2>
-            <div class="teams-grid">
-                <!-- Group B (Right Side) -->
-                <div>
-                    <div style="text-align: center;">
-                        <h3 class="group-title">Group B</h3>
-                    </div>
-                    <div style="display: flex; flex-direction: column; gap: 16px;">
-                        <div class="team-rectangle-card group-b-card">
-                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">🔥</span></div>
-                            <div class="team-info">
-                                <h3>تيدوكلا اكال ملولن</h3>
-                                <p>المسؤول: محمد اساوري</p>
-                            </div>
-                        </div>
-                        <div class="team-rectangle-card group-b-card">
-                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">⚡</span></div>
-                            <div class="team-info">
-                                <h3>نجم ميرا</h3>
-                                <p>المسؤول: محمد أبو الحرر</p>
-                            </div>
-                        </div>
-                        <div class="team-rectangle-card group-b-card">
-                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">🛡️</span></div>
-                            <div class="team-info">
-                                <h3>شباب العيون وسى</h3>
-                                <p>المسؤول: اسماعيل العسيري</p>
-                            </div>
-                        </div>
-                        <div class="team-rectangle-card group-b-card">
-                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">🛑</span></div>
-                            <div class="team-info">
-                                <h3>اتحاد اوشان وجان</h3>
-                                <p>المسؤول: </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Group A (Left Side) -->
-                <div>
-                    <div style="text-align: center;">
-                        <h3 class="group-title">Group A</h3>
-                    </div>
-                    <div style="display: flex; flex-direction: column; gap: 16px;">
-                        <div class="team-rectangle-card group-a-card">
-                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">🔰</span></div>
-                            <div class="team-info">
-                                <h3>اشبال انونعدو</h3>
-                                <p>المسؤول: هشام حمداني</p>
-                            </div>
-                        </div>
-                        <div class="team-rectangle-card group-a-card">
-                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">⚔️</span></div>
-                            <div class="team-info">
-                                <h3>تامونت اسمن</h3>
-                                <p>المسؤول: العربي النية</p>
-                            </div>
-                        </div>
-                        <div class="team-rectangle-card group-a-card">
-                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">🦅</span></div>
-                            <div class="team-info">
-                                <h3>ج.ر. ازغار وجان</h3>
-                                <p>المسؤول: عبد الله الرفيق</p>
-                            </div>
-                        </div>
-                        <div class="team-rectangle-card group-a-card">
-                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">👑</span></div>
-                            <div class="team-info">
-                                <h3>شباب وارزميمن</h3>
-                                <p>المسؤول: عبد السلام ايت بكريم</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- 4. المباريات -->
         <section class="section matches-section max-width pt-0" id="matches-section">
             <div class="matches-header">
                 <p class="matches-subtitle">NEXT MATCHES</p>
+                <div id="countdown-container"></div>
                 <h2 class="matches-title">مباريات الجولة الأولى</h2>
                 <p class="matches-date">الأحد 10 ماي 2026</p>
             </div>
@@ -254,6 +175,89 @@
                 </div>
             </div>
 
+        </section>
+
+        <!-- 2. الفرق المشاركة -->
+        <section class="section max-width">
+            <h2 class="section-title">الفرق المشاركة</h2>
+            <div class="teams-grid">
+                <!-- Group B (Right Side) -->
+                <div>
+                    <div style="text-align: center;">
+                        <h3 class="group-title">Group B</h3>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 16px;">
+                        <div class="team-rectangle-card group-b-card">
+                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">🔥</span></div>
+                            <div class="team-info">
+                                <h3>تيدوكلا اكال ملولن</h3>
+                                <p>المسؤول: محمد اساوري</p>
+                            </div>
+                        </div>
+                        <div class="team-rectangle-card group-b-card">
+                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">⚡</span></div>
+                            <div class="team-info">
+                                <h3>نجم ميرا</h3>
+                                <p>المسؤول: محمد أبو الحرر</p>
+                            </div>
+                        </div>
+                        <div class="team-rectangle-card group-b-card">
+                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">🛡️</span></div>
+                            <div class="team-info">
+                                <h3>شباب العيون وسى</h3>
+                                <p>المسؤول: اسماعيل العسيري</p>
+                            </div>
+                        </div>
+                        <div class="team-rectangle-card group-b-card">
+                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">🛑</span></div>
+                            <div class="team-info">
+                                <h3>اتحاد اوشان وجان</h3>
+                                <p>المسؤول: </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group A (Left Side) -->
+                <div>
+                    <div style="text-align: center;">
+                        <h3 class="group-title">Group A</h3>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 16px;">
+                        <div class="team-rectangle-card group-a-card">
+                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">🔰</span></div>
+                            <div class="team-info">
+                                <h3>اشبال انونعدو</h3>
+                                <p>المسؤول: هشام حمداني</p>
+                            </div>
+                        </div>
+                        <div class="team-rectangle-card group-a-card">
+                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">⚔️</span></div>
+                            <div class="team-info">
+                                <h3>تامونت اسمن</h3>
+                                <p>المسؤول: العربي النية</p>
+                            </div>
+                        </div>
+                        <div class="team-rectangle-card group-a-card">
+                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">🦅</span></div>
+                            <div class="team-info">
+                                <h3>ج.ر. ازغار وجان</h3>
+                                <p>المسؤول: عبد الله الرفيق</p>
+                            </div>
+                        </div>
+                        <div class="team-rectangle-card group-a-card">
+                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">👑</span></div>
+                            <div class="team-info">
+                                <h3>شباب وارزميمن</h3>
+                                <p>المسؤول: عبد السلام ايت بكريم</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section max-width pt-0">
             <div class="all-matches-list">
                 <h2 class="section-title">برنامج المباريات الكامل</h2>
                 <!-- الجولة الأولى -->
@@ -640,6 +644,48 @@
     <script>
       lucide.createIcons();
     </script>
+    <script>
+      (function() {
+        // Target date: 10 May 2026, 14:00 Africa/Casablanca is UTC 13:00 (Casablanca uses UTC+1)
+        const targetDate = new Date(Date.UTC(2026, 4, 10, 13, 0, 0)).getTime();
 
+        const countdownContainer = document.getElementById('countdown-container');
+        if (!countdownContainer) return;
 
+        function updateCountdown() {
+          const now = new Date().getTime();
+          const distance = targetDate - now;
+
+          if (distance <= 0) {
+            countdownContainer.innerHTML = '<div class="countdown-message">⚽ المباراة بدأت الآن</div>';
+            return;
+          }
+
+          const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+          const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+          const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+          const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+          const formattedDays = String(days).padStart(2, '0');
+          const formattedHours = String(hours).padStart(2, '0');
+          const formattedMinutes = String(minutes).padStart(2, '0');
+          const formattedSeconds = String(seconds).padStart(2, '0');
+
+          countdownContainer.innerHTML = `
+            <div class="live-countdown">
+              <div class="countdown-segment">${formattedDays}</div>
+              <div class="countdown-separator">:</div>
+              <div class="countdown-segment">${formattedHours}</div>
+              <div class="countdown-separator">:</div>
+              <div class="countdown-segment">${formattedMinutes}</div>
+              <div class="countdown-separator">:</div>
+              <div class="countdown-segment">${formattedSeconds}</div>
+            </div>
+          `;
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+      })();
+    </script>
 </body></html>
