@@ -392,8 +392,12 @@
             <div class="section-header">
                 <h2 class="section-title">جدول الترتيب</h2>
             </div>
-            <h2 class="group-standings-title">المجموعة A</h2>
-            <div class="table-container sporty-table-container" style="margin-bottom: 3rem;">
+            <div style="display: flex; justify-content: flex-start; margin-right: 32px;">
+                <div style="background: rgba(16, 185, 129, 0.1); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.2); border-bottom: none; border-radius: 8px 8px 0 0; padding: 6px 24px; font-weight: 700; font-size: 1rem; position: relative; z-index: 2; margin-bottom: -1px;">
+                    A
+                </div>
+            </div>
+            <div class="table-container sporty-table-container" style="margin-bottom: 3rem; position: relative; z-index: 1;">
                 <table class="sporty-table">
                     <thead>
                         <tr>
@@ -415,8 +419,12 @@
                 </table>
             </div>
 
-            <h2 class="group-standings-title">المجموعة B</h2>
-            <div class="table-container sporty-table-container">
+            <div style="display: flex; justify-content: flex-start; margin-right: 32px;">
+                <div style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; border: 1px solid rgba(59, 130, 246, 0.2); border-bottom: none; border-radius: 8px 8px 0 0; padding: 6px 24px; font-weight: 700; font-size: 1rem; position: relative; z-index: 2; margin-bottom: -1px;">
+                    B
+                </div>
+            </div>
+            <div class="table-container sporty-table-container" style="position: relative; z-index: 1;">
                 <table class="sporty-table">
                     <thead>
                         <tr>
@@ -462,6 +470,7 @@
                     border: 1px solid var(--slate-100, #f1f5f9);
                     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
                     transition: transform 0.2s ease, box-shadow 0.2s ease;
+                    position: relative;
                 }
                 .team-perf-card:hover {
                     transform: translateY(-2px);
@@ -556,14 +565,35 @@
 
                 .neon-orange { border-color: rgba(249, 115, 22, 0.4); box-shadow: 0 0 12px rgba(249, 115, 22, 0.15); }
                 .neon-orange:hover { box-shadow: 0 4px 16px rgba(249, 115, 22, 0.25); border-color: rgba(249, 115, 22, 0.6); }
+
+                .group-badge {
+                    position: absolute;
+                    top: 12px;
+                    right: 12px;
+                    font-size: 0.75rem;
+                    font-weight: 700;
+                    padding: 2px 8px;
+                    border-radius: 6px;
+                }
+                .group-badge-a {
+                    background: rgba(16, 185, 129, 0.1);
+                    color: rgba(16, 185, 129, 1);
+                    border: 1px solid rgba(16, 185, 129, 0.2);
+                }
+                .group-badge-b {
+                    background: rgba(59, 130, 246, 0.1);
+                    color: rgba(59, 130, 246, 1);
+                    border: 1px solid rgba(59, 130, 246, 0.2);
+                }
             </style>
 
             <div class="team-perf-grid">
-                <!-- Card 1 -->
-                <div class="team-perf-card neon-green">
+                <!-- Card 2 -->
+                <div class="team-perf-card neon-orange">
+                    <div class="group-badge group-badge-a">A</div>
                     <div class="team-perf-card-header">
-                        <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/4_twh5yr.png" alt="شباب العيون وسى"></div>
-                        <span class="team-perf-team-name">شباب العيون وسى</span>
+                        <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/6_iauep6.png" alt="تامونت اسمن"></div>
+                        <span class="team-perf-team-name">تامونت اسمن</span>
                     </div>
                     <div class="team-perf-stats">
                         <div class="team-perf-stat-item">
@@ -585,8 +615,9 @@
                     </div>
                 </div>
 
-                <!-- Card 2 -->
+                <!-- Card 3 -->
                 <div class="team-perf-card neon-blue">
+                    <div class="group-badge group-badge-a">A</div>
                     <div class="team-perf-card-header">
                         <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/7_bvjpjy.png" alt="اشبال انونعدو"></div>
                         <span class="team-perf-team-name">اشبال انونعدو</span>
@@ -611,8 +642,9 @@
                     </div>
                 </div>
 
-                <!-- Card 3 -->
+                <!-- Card 4 -->
                 <div class="team-perf-card neon-purple">
+                    <div class="group-badge group-badge-a">A</div>
                     <div class="team-perf-card-header">
                         <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267618/1_nuuikf.png" alt="شباب وارزميمن"></div>
                         <span class="team-perf-team-name">شباب وارزميمن</span>
@@ -637,8 +669,9 @@
                     </div>
                 </div>
 
-                <!-- Card 4 -->
+                <!-- Card 5 -->
                 <div class="team-perf-card neon-red">
+                    <div class="group-badge group-badge-a">A</div>
                     <div class="team-perf-card-header">
                         <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/5_lj42mh.png" alt="ج.ر. ازغار وجان"></div>
                         <span class="team-perf-team-name">ج.ر. ازغار وجان</span>
@@ -662,9 +695,38 @@
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <!-- Card 5 -->
+            <div class="team-perf-grid">
+                <!-- Card 1 -->
+                <div class="team-perf-card neon-green">
+                    <div class="group-badge group-badge-b">B</div>
+                    <div class="team-perf-card-header">
+                        <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/4_twh5yr.png" alt="شباب العيون وسى"></div>
+                        <span class="team-perf-team-name">شباب العيون وسى</span>
+                    </div>
+                    <div class="team-perf-stats">
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">لعب</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">فاز</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">خسر</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">نقاط</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 6 -->
                 <div class="team-perf-card neon-yellow">
+                    <div class="group-badge group-badge-b">B</div>
                     <div class="team-perf-card-header">
                         <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/3_bswruy.png" alt="نجم ميرا"></div>
                         <span class="team-perf-team-name">نجم ميرا</span>
@@ -689,8 +751,9 @@
                     </div>
                 </div>
 
-                <!-- Card 6 -->
+                <!-- Card 7 -->
                 <div class="team-perf-card neon-cyan">
+                    <div class="group-badge group-badge-b">B</div>
                     <div class="team-perf-card-header">
                         <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267618/8_eoxblp.png" alt="تيدوكلا اكال ملولن"></div>
                         <span class="team-perf-team-name">تيدوكلا اكال ملولن</span>
@@ -715,37 +778,12 @@
                     </div>
                 </div>
 
-                <!-- Card 7 -->
+                <!-- Card 8 -->
                 <div class="team-perf-card neon-pink">
+                    <div class="group-badge group-badge-b">B</div>
                     <div class="team-perf-card-header">
                         <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/2_dp1ude.png" alt="اتحاد اوشان وجان"></div>
                         <span class="team-perf-team-name">اتحاد اوشان وجان</span>
-                    </div>
-                    <div class="team-perf-stats">
-                        <div class="team-perf-stat-item">
-                            <span class="team-perf-stat-value">—</span>
-                            <span class="team-perf-stat-label">لعب</span>
-                        </div>
-                        <div class="team-perf-stat-item">
-                            <span class="team-perf-stat-value">—</span>
-                            <span class="team-perf-stat-label">فاز</span>
-                        </div>
-                        <div class="team-perf-stat-item">
-                            <span class="team-perf-stat-value">—</span>
-                            <span class="team-perf-stat-label">خسر</span>
-                        </div>
-                        <div class="team-perf-stat-item">
-                            <span class="team-perf-stat-value">—</span>
-                            <span class="team-perf-stat-label">نقاط</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 8 -->
-                <div class="team-perf-card neon-orange">
-                    <div class="team-perf-card-header">
-                        <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/6_iauep6.png" alt="تامونت اسمن"></div>
-                        <span class="team-perf-team-name">تامونت اسمن</span>
                     </div>
                     <div class="team-perf-stats">
                         <div class="team-perf-stat-item">
