@@ -36,9 +36,9 @@
         <!-- أزرار التنقل السريعة -->
         <section class="section max-width" style="padding-top: 32px; padding-bottom: 48px;">
             <div class="league-info-buttons">
-                <a href="#" class="league-info-btn league-info-btn-primary">النتائج</a>
-                <a href="#" class="league-info-btn league-info-btn-primary">المباريات</a>
-                <a href="#" class="league-info-btn league-info-btn-primary">الترتيب</a>
+                <a href="#standings" class="league-info-btn league-info-btn-primary">الترتيب</a>
+                <a href="#matches-full-schedule" class="league-info-btn league-info-btn-primary">المباريات</a>
+                <a href="#team-performance" class="league-info-btn league-info-btn-primary">أداء الفرق</a>
             </div>
         </section>
 
@@ -63,7 +63,7 @@
                                 </div>
                                 <div class="match-vs-text">VS</div>
                                 <div class="match-team">
-                                    <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">⚔️</span></div>
+                                    <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/6_iauep6.png" alt="تامونت اسمن" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
                                 </div>
                             </div>
                             <div class="match-names-row">
@@ -177,94 +177,14 @@
 
         </section>
 
-        <!-- 2. الفرق المشاركة -->
-        <section class="section max-width">
-            <h2 class="section-title">الفرق المشاركة</h2>
-            <div class="teams-grid">
-                <!-- Group B (Right Side) -->
-                <div>
-                    <div style="text-align: center;">
-                        <h3 class="group-title">Group B</h3>
-                    </div>
-                    <div style="display: flex; flex-direction: column; gap: 16px;">
-                        <div class="team-rectangle-card group-b-card">
-                            <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267618/8_eoxblp.png" alt="تيدوكلا اكال ملولن" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
-                            <div class="team-info">
-                                <h3>تيدوكلا اكال ملولن</h3>
-                                <p>المسؤول: محمد اساوري</p>
-                            </div>
-                        </div>
-                        <div class="team-rectangle-card group-b-card">
-                            <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/3_bswruy.png" alt="نجم ميرا" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
-                            <div class="team-info">
-                                <h3>نجم ميرا</h3>
-                                <p>المسؤول: محمد أبو الحرر</p>
-                            </div>
-                        </div>
-                        <div class="team-rectangle-card group-b-card">
-                            <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/4_twh5yr.png" alt="شباب العيون وسى" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
-                            <div class="team-info">
-                                <h3>شباب العيون وسى</h3>
-                                <p>المسؤول: اسماعيل العسيري</p>
-                            </div>
-                        </div>
-                        <div class="team-rectangle-card group-b-card">
-                            <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/2_dp1ude.png" alt="اتحاد اوشان وجان" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
-                            <div class="team-info">
-                                <h3>اتحاد اوشان وجان</h3>
-                                <p>المسؤول: </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Group A (Left Side) -->
-                <div>
-                    <div style="text-align: center;">
-                        <h3 class="group-title">Group A</h3>
-                    </div>
-                    <div style="display: flex; flex-direction: column; gap: 16px;">
-                        <div class="team-rectangle-card group-a-card">
-                            <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/7_bvjpjy.png" alt="اشبال انونعدو" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
-                            <div class="team-info">
-                                <h3>اشبال انونعدو</h3>
-                                <p>المسؤول: هشام حمداني</p>
-                            </div>
-                        </div>
-                        <div class="team-rectangle-card group-a-card">
-                            <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">⚔️</span></div>
-                            <div class="team-info">
-                                <h3>تامونت اسمن</h3>
-                                <p>المسؤول: العربي النية</p>
-                            </div>
-                        </div>
-                        <div class="team-rectangle-card group-a-card">
-                            <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/5_lj42mh.png" alt="ج.ر. ازغار وجان" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
-                            <div class="team-info">
-                                <h3>ج.ر. ازغار وجان</h3>
-                                <p>المسؤول: عبد الله الرفيق</p>
-                            </div>
-                        </div>
-                        <div class="team-rectangle-card group-a-card">
-                            <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267618/1_nuuikf.png" alt="شباب وارزميمن" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
-                            <div class="team-info">
-                                <h3>شباب وارزميمن</h3>
-                                <p>المسؤول: عبد السلام ايت بكريم</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section max-width pt-0">
+        <section id="matches-full-schedule" class="section max-width pt-0">
             <div class="all-matches-list">
                 <h2 class="section-title">برنامج المباريات الكامل</h2>
                 <!-- الجولة الأولى -->
                 <div class="match-round-title">الجولة الأولى – الأحد 10 ماي 2026</div>
                 <div class="all-match-row">
                     <div class="am-team">
-                        <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">⚔️</span></div>
+                        <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/6_iauep6.png" alt="تامونت اسمن" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
                         <span class="am-team-name">تامونت اسمن</span>
                     </div>
                     <div class="am-center">
@@ -372,7 +292,7 @@
                         <span class="am-vs">VS</span>
                     </div>
                     <div class="am-team am-team-right">
-                        <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">⚔️</span></div>
+                        <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/6_iauep6.png" alt="تامونت اسمن" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
                         <span class="am-team-name">تامونت اسمن</span>
                     </div>
                 </div>
@@ -430,7 +350,7 @@
                         <span class="am-vs">VS</span>
                     </div>
                     <div class="am-team am-team-right">
-                        <div class="team-logo-placeholder"><span style="font-size: 20px; line-height: 1; display: flex; justify-content: center; align-items: center;">⚔️</span></div>
+                        <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/6_iauep6.png" alt="تامونت اسمن" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
                         <span class="am-team-name">تامونت اسمن</span>
                     </div>
                 </div>
@@ -468,7 +388,7 @@
         </section>
 
         <!-- 3. جدول الترتيب -->
-        <section class="section max-width pt-0">
+        <section id="standings" class="section max-width pt-0">
             <div class="section-header">
                 <h2 class="section-title">جدول الترتيب</h2>
             </div>
@@ -516,6 +436,392 @@
                         <tr><td>4</td><td>-</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
                     </tbody>
                 </table>
+            </div>
+        </section>
+
+        <!-- Team Performance Section -->
+        <section class="section max-width pt-0" id="team-performance">
+            <div class="section-header">
+                <h2 class="section-title">أداء الفرق</h2>
+            </div>
+            
+            <style>
+                .team-perf-grid {
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                    gap: 16px;
+                    margin-bottom: 24px;
+                }
+                .team-perf-card {
+                    background: var(--bg, #ffffff);
+                    border-radius: 12px;
+                    padding: 24px 16px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 20px;
+                    border: 1px solid var(--slate-100, #f1f5f9);
+                    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+                    transition: transform 0.2s ease, box-shadow 0.2s ease;
+                }
+                .team-perf-card:hover {
+                    transform: translateY(-2px);
+                    box-shadow: 0 4px 12px rgba(38, 212, 148, 0.1);
+                }
+                .team-perf-card-header {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 12px;
+                }
+                .team-perf-team-name {
+                    font-weight: 700;
+                    color: var(--slate-900);
+                    font-size: 1rem;
+                    text-align: right;
+                }
+                .team-perf-logo {
+                    width: 40px;
+                    height: 40px;
+                    border-radius: 50%;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    background: transparent;
+                }
+                .team-perf-logo img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: contain;
+                    border-radius: 50%;
+                }
+                .team-perf-stats {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    width: 100%;
+                }
+                .team-perf-stat-item {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    gap: 6px;
+                }
+                .team-perf-stat-value {
+                    font-weight: 800;
+                    font-size: 1.25rem;
+                    color: var(--slate-900);
+                }
+                .team-perf-stat-label {
+                    font-size: 0.85rem;
+                    color: var(--slate-500);
+                    font-weight: 500;
+                }
+
+                @media (max-width: 1024px) {
+                    .team-perf-grid {
+                        grid-template-columns: repeat(2, 1fr);
+                    }
+                }
+
+                @media (max-width: 640px) {
+                    .team-perf-grid {
+                        grid-template-columns: 1fr;
+                        gap: 12px;
+                    }
+                    .team-perf-card {
+                        padding: 20px 16px;
+                    }
+                }
+            </style>
+
+            <div class="team-perf-grid">
+                <!-- Card 1 -->
+                <div class="team-perf-card">
+                    <div class="team-perf-card-header">
+                        <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/4_twh5yr.png" alt="شباب العيون وسى"></div>
+                        <span class="team-perf-team-name">شباب العيون وسى</span>
+                    </div>
+                    <div class="team-perf-stats">
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">لعب</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">فاز</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">خسر</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">نقاط</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="team-perf-card">
+                    <div class="team-perf-card-header">
+                        <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/7_bvjpjy.png" alt="اشبال انونعدو"></div>
+                        <span class="team-perf-team-name">اشبال انونعدو</span>
+                    </div>
+                    <div class="team-perf-stats">
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">لعب</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">فاز</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">خسر</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">نقاط</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="team-perf-card">
+                    <div class="team-perf-card-header">
+                        <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267618/1_nuuikf.png" alt="شباب وارزميمن"></div>
+                        <span class="team-perf-team-name">شباب وارزميمن</span>
+                    </div>
+                    <div class="team-perf-stats">
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">لعب</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">فاز</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">خسر</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">نقاط</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="team-perf-card">
+                    <div class="team-perf-card-header">
+                        <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/5_lj42mh.png" alt="ج.ر. ازغار وجان"></div>
+                        <span class="team-perf-team-name">ج.ر. ازغار وجان</span>
+                    </div>
+                    <div class="team-perf-stats">
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">لعب</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">فاز</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">خسر</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">نقاط</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="team-perf-card">
+                    <div class="team-perf-card-header">
+                        <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/3_bswruy.png" alt="نجم ميرا"></div>
+                        <span class="team-perf-team-name">نجم ميرا</span>
+                    </div>
+                    <div class="team-perf-stats">
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">لعب</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">فاز</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">خسر</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">نقاط</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="team-perf-card">
+                    <div class="team-perf-card-header">
+                        <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267618/8_eoxblp.png" alt="تيدوكلا اكال ملولن"></div>
+                        <span class="team-perf-team-name">تيدوكلا اكال ملولن</span>
+                    </div>
+                    <div class="team-perf-stats">
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">لعب</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">فاز</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">خسر</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">نقاط</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="team-perf-card">
+                    <div class="team-perf-card-header">
+                        <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/2_dp1ude.png" alt="اتحاد اوشان وجان"></div>
+                        <span class="team-perf-team-name">اتحاد اوشان وجان</span>
+                    </div>
+                    <div class="team-perf-stats">
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">لعب</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">فاز</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">خسر</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">نقاط</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="team-perf-card">
+                    <div class="team-perf-card-header">
+                        <div class="team-perf-logo"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/6_iauep6.png" alt="تامونت اسمن"></div>
+                        <span class="team-perf-team-name">تامونت اسمن</span>
+                    </div>
+                    <div class="team-perf-stats">
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">لعب</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">فاز</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">خسر</span>
+                        </div>
+                        <div class="team-perf-stat-item">
+                            <span class="team-perf-stat-value">—</span>
+                            <span class="team-perf-stat-label">نقاط</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. الفرق المشاركة -->
+        <section class="section max-width">
+            <h2 class="section-title">الفرق المشاركة</h2>
+            <div class="teams-grid">
+                <!-- Group B (Right Side) -->
+                <div>
+                    <div style="text-align: center;">
+                        <h3 class="group-title">Group B</h3>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 16px;">
+                        <div class="team-rectangle-card group-b-card">
+                            <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267618/8_eoxblp.png" alt="تيدوكلا اكال ملولن" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
+                            <div class="team-info">
+                                <h3>تيدوكلا اكال ملولن</h3>
+                                <p>المسؤول: محمد اساوري</p>
+                            </div>
+                        </div>
+                        <div class="team-rectangle-card group-b-card">
+                            <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/3_bswruy.png" alt="نجم ميرا" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
+                            <div class="team-info">
+                                <h3>نجم ميرا</h3>
+                                <p>المسؤول: محمد أبو الحرر</p>
+                            </div>
+                        </div>
+                        <div class="team-rectangle-card group-b-card">
+                            <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/4_twh5yr.png" alt="شباب العيون وسى" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
+                            <div class="team-info">
+                                <h3>شباب العيون وسى</h3>
+                                <p>المسؤول: اسماعيل العسيري</p>
+                            </div>
+                        </div>
+                        <div class="team-rectangle-card group-b-card">
+                            <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/2_dp1ude.png" alt="اتحاد اوشان وجان" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
+                            <div class="team-info">
+                                <h3>اتحاد اوشان وجان</h3>
+                                <p>المسؤول: </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group A (Left Side) -->
+                <div>
+                    <div style="text-align: center;">
+                        <h3 class="group-title">Group A</h3>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 16px;">
+                        <div class="team-rectangle-card group-a-card">
+                            <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/7_bvjpjy.png" alt="اشبال انونعدو" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
+                            <div class="team-info">
+                                <h3>اشبال انونعدو</h3>
+                                <p>المسؤول: هشام حمداني</p>
+                            </div>
+                        </div>
+                        <div class="team-rectangle-card group-a-card">
+                            <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/6_iauep6.png" alt="تامونت اسمن" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
+                            <div class="team-info">
+                                <h3>تامونت اسمن</h3>
+                                <p>المسؤول: العربي النية</p>
+                            </div>
+                        </div>
+                        <div class="team-rectangle-card group-a-card">
+                            <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267619/5_lj42mh.png" alt="ج.ر. ازغار وجان" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
+                            <div class="team-info">
+                                <h3>ج.ر. ازغار وجان</h3>
+                                <p>المسؤول: عبد الله الرفيق</p>
+                            </div>
+                        </div>
+                        <div class="team-rectangle-card group-a-card">
+                            <div class="team-logo-placeholder" style="background: transparent;"><img src="https://res.cloudinary.com/dbkjdvb7h/image/upload/f_auto,q_auto/v1778267618/1_nuuikf.png" alt="شباب وارزميمن" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;"></div>
+                            <div class="team-info">
+                                <h3>شباب وارزميمن</h3>
+                                <p>المسؤول: عبد السلام ايت بكريم</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
